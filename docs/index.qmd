@@ -1,14 +1,20 @@
 ---
 title: "A minimal example"
 date: today
-author: First Last 
+author: Wycliffe Otieno 
 format:
   html:
     toc: true
+    code-fold: true
 execute:
   warning: false
 editor: visual
 ---
+
+```{r}
+library(usethis) 
+use_git_config(user.name = "wotieno", user.email = "wycliffeawino246@gmail.com")
+```
 
 ## Data
 
